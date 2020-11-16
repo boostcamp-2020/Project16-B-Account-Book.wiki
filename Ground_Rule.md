@@ -14,7 +14,7 @@
 
 <br>
 
-## 💰 MDD: 
+## 💰 MDD
 - **`M`oney-`D`riven-`D`evelopment**
 - 예지님 Confirm 후...
 
