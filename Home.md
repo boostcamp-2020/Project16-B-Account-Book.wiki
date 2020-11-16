@@ -6,6 +6,7 @@
 - [코딩 컨벤션](Coding_Convention)
 - [기술 관련 공유](Tech_Sharing)
 - [트러블슈팅](Trouble_Shooting)
+- [기타 논의](Discussion)
 
 <br>
 
