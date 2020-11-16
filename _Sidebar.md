@@ -2,9 +2,9 @@
 - [Home](Home)
 - [그라운드 룰](Ground_Rule)
 - [기능 리스트](Feature_List)
-- [Github 사용 규칙](Github_Rule)
+- [Github 사용규칙](Github_Rule)
 - [코딩 컨벤션](Coding_Convention)
-- [기술 관련 공유](Tech_Sharing)
+- [기술관련 공유](Tech_Sharing)
 - [트러블슈팅](Trouble_Shooting)
 - [기타 논의](Discussion)
 
