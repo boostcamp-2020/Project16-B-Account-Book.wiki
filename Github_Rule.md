@@ -20,8 +20,7 @@
 
 <br>
 
-### Issue Convention (label과 함께 생성)
-
+## Issue Convention (label과 함께 생성)
 ```js
 ## 💡 이슈 내용
 - 해당 이슈의 내용과 기대되는 결과를 적어주세요.
@@ -33,8 +32,7 @@
 
 <br>
 
-### PR Convention
-
+## PR Convention
 ```js
 ## ✅ 작업 내용
 - [ ] Todo1
@@ -48,3 +46,12 @@
 ## 🔒 관련이슈 (Optional)
 - (close #issueNumber) 형식으로 닫을 이슈를 명시해주세요.
 ```
+
+<br>
+
+## Git 브랜치 전략
+### 1. `master`: Production 브랜치
+### 2. `dev` → 개발용 브랜치
+### 3. 기능별 브랜치
+- `dev` 브랜치에서 각자 checkout해서(e.g.`issue-list`) 생성
+- 개발 완료 후, dev 브랜치로 다시 merge
