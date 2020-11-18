@@ -17,15 +17,16 @@
 
 ### 20-11-18 스크럼
 ### [FE] React 구조
-- 이전 프로젝트 👉 Components 디렉토리 안에, feature 별 디렉토리를 두고 개발 진행
-- [Container 관리 예시](https://github.com/CodeSoom/week8-assignment-1/blob/daadaadaah/src/containers/LoginFormContainer.jsx)
+- 이전 프로젝트 <br />
+  👉 Components 디렉토리 안에, feature 별 디렉토리를 두고 개발 진행
+- [Container 관리 예시](https://github.com/CodeSoom/week8-assignment-1/blob/daadaadaah/src/containers/LoginFormContainer.jsx) 방법도 있음
+- [전역 상태 관리 공부](https://velog.io/@djaxornwkd12/%EC%A0%84%EC%97%AD%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC-Redux%EC%97%90-%EB%8C%80%ED%95%B4-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90) 하기
 
 ### [FE] Redux 사용
 - Redux vs Mobx 중 Redux 사용으로 결정
 
-### [BE] Test 추가
-- jest + superTest
-
+#### [HW] [TDD는 무엇이고 왜 하는것일까?](https://www.notion.so/6-TDD-584c7af698e444b8a3d1d9bf7f91e71b)
+- 수업 듣기 전 함께 자료조사
 
 
 
