@@ -17,7 +17,8 @@
 
 ### 20-11-18 스크럼
 ### [FE] React 구조
-- Components 디렉토리 안에, feature 별 디렉토리  
+- 이전 프로젝트 👉 Components 디렉토리 안에, feature 별 디렉토리를 두고 개발 진행
+- [Container 관리 예시](https://github.com/CodeSoom/week8-assignment-1/blob/daadaadaah/src/containers/LoginFormContainer.jsx)
 
 ### [FE] Redux 사용
 - Redux vs Mobx 중 Redux 사용으로 결정
