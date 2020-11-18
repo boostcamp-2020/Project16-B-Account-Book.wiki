@@ -1,8 +1,8 @@
 ## 😃 팀원
 
-- J018 권예지
-- J169 임기봉
-- J188 정지찬
+- [J018 권예지](https://github.com/Yejikwon)
+- [J169 임기봉](https://github.com/gyim1345)
+- [J188 정지찬](https://github.com/jch422)
 
 ## 🌏 Global
 - [Home](Home)
