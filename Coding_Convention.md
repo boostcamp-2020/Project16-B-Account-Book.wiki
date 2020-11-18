@@ -16,18 +16,15 @@
 - **BE**: `module.exports = ... / require(...)`
 ### 9. 만약 주석이 필요한 경우 
 - `// TODO: 해야 할 일 혹은 한 일을 적어줍니다.(2020.10.30)`
-### 10. DB & BE 파일명 동기화(예지님 Confirm 필요..)
+### 10. DB & BE 파일명 동기화
 ```
 [ DB ]
-사용자테이블 -> users
-이슈테이블 -> issues
+사용자테이블 -> user
+이슈테이블 -> issue
 
 [ BE ]
 models/user.model.js
 models/issue.model.js
-
-models/users.model.js
-models/issues.model.js
 ```
 
 ### 11. 매직넘버 사용을 지양합니다.
