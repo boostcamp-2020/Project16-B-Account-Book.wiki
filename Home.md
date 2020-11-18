@@ -23,11 +23,6 @@
 
 <br>
 
-## 📆 스프린트 계획 회의록
-- [Week 1](Sprint_W1)
-
-<br>
-
 ## 🎞 팀 회고록
 - [Week 1](Retrospection_W1)
 
