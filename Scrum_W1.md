@@ -18,15 +18,13 @@
 ### 20-11-18 스크럼
 ### [FE] React 구조
 - Components 디렉토리 안에, feature 별 디렉토리  
-<br />
 
 ### [FE] Redux 사용
 - Redux vs Mobx 중 Redux 사용으로 결정
-<br />
 
 ### [BE] Test 추가
 - jest + superTest
-<br />
+
 
 
 
