@@ -4,6 +4,7 @@
 - [기능 리스트](Feature_List)
 - [Github 사용규칙](Github_Rule)
 - [코딩 컨벤션](Coding_Convention)
+- [기술 스택 논의](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%85%BC%EC%9D%98)
 - [기술관련 공유](Tech_Sharing)
 - [트러블슈팅](Trouble_Shooting)
 - [기타 논의](Discussion)
