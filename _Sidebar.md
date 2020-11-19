@@ -4,7 +4,7 @@
 - [기능 리스트](Feature_List)
 - [Github 사용규칙](Github_Rule)
 - [코딩 컨벤션](Coding_Convention)
-- [기술 스택 논의](기술 스택 논의)
+- [기술 스택 논의](기술_스택_논의)
 - [기술관련 공유](Tech_Sharing)
 - [트러블슈팅](Trouble_Shooting)
 - [기타 논의](Discussion)
