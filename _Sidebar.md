@@ -14,6 +14,7 @@
 - [API 명세서](API_Statement)
 - [FE 프로젝트 구조](FE_Architecture)
 - [BE 프로젝트 구조](BE_Architecture)
+- [기획서](기획서)
 
 ## 📜 스크럼 기록
 - [Week 1](Scrum_W1)
