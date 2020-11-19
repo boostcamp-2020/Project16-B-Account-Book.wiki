@@ -1,4 +1,3 @@
-# Trouble shooting 
 ## #1 webpack config
 
 - 웹팩 config를 잘못 적용해서 cannot /GET 와 404 에러가 떴던 이슈.
