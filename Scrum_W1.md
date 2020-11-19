@@ -27,7 +27,9 @@
 
 #### [HW] [TDD는 무엇이고 왜 하는것일까?](https://www.notion.so/6-TDD-584c7af698e444b8a3d1d9bf7f91e71b)
 - 수업 듣기 전 함께 자료조사
+
 <hr />
+
 ### 20-11-19 스크럼
 ## 권예지 J018
 - typescript 공부
