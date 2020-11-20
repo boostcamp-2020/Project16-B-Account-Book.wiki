@@ -160,6 +160,7 @@ Write here
 
 <details>
   <summary>🔖 <b>화면 설계 (기획서)</b> </summary>
+<br>
 
 - `moqups`를 활용해 기획서를 작성했습니다.
 
