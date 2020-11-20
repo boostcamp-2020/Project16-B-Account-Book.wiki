@@ -8,7 +8,7 @@
 
 ## Collections
 
-![erd](https://user-images.githubusercontent.com/57941049/99780119-5e5a6c00-2b59-11eb-9548-7632e56cefd2.jpeg)
+![erd](https://user-images.githubusercontent.com/57941049/99783468-cd39c400-2b5d-11eb-8517-7cc5ee02d564.jpeg)
 
 ## Mongoose schema
 ```
