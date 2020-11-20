@@ -66,9 +66,21 @@ https://stackoverflow.com/questions/40078688/webpack-publicpath-path-and-webpack
 - koa가 express보다 더 가볍다.
 
 
-
-
-
+<hr />
+### 20-11-20 스크럼
+## 임기봉 J169
+- redux 공부시작
+- 제일 중요한 원칙?
+    * 상태값을 하나의 객체에 저장
+    * 상태값들은 불변 객체여야만 한다
+    * 상태값은 순수함수에 의해서만 변경되어야 한다
+    * api 호출은 부수효과(?)이므로 순수함수가 아니다
+    * api 호출을 action 생성자 또는 미들웨어를 통해 하는것이 바람직하다 
+## 정지찬 J188
+- logo랑 service명 고민해보았습니다
+- tailorbrands.com에서 로고제작
+- 기획서(화면설계)에 가계부 선택 페이지 추가
+- 주말동안 redux, koa, mongoDB 공부예정입니다
 
 
 
