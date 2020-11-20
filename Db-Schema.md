@@ -1,6 +1,6 @@
 ## Collections
 
-![erd](https://user-images.githubusercontent.com/57941049/99780119-5e5a6c00-2b59-11eb-9548-7632e56cefd2.jpeg)
+![erd](https://user-images.githubusercontent.com/57941049/99783866-59e48200-2b5e-11eb-9931-96e94e61a03a.jpeg)
 
 ## Mongoose schema
 ```
@@ -26,7 +26,7 @@ const transactions = new Schema(
     accountBookId: Number,
     date: Date,
     category: String,
-    card: String,
+    paymentMethod: String,
     description: String,
     cost: Number,
     tag: [String],
@@ -36,7 +36,7 @@ const transactions = new Schema(
 );
 ```
 ```
-const account = new Schema(
+const paymentMethod = new Schema(
   {
     name: String
   },
