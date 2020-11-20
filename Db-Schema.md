@@ -59,7 +59,7 @@ const tag = new Schema(
 
 
 
-## db Collection sample
+## Db Collection sample
 
 ### user
 ```
