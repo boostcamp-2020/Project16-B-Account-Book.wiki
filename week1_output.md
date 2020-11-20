@@ -290,3 +290,7 @@ Write here
 ~~~
 
 </details>
+
+<details>
+기타논의
+</details>
