@@ -293,6 +293,7 @@ Write here
 
 <details>
 <summary>:muscle: <b>기타 논의</b></summary>
+
 ## 멘토님한테 물어볼 토픽
 - N-Screen란 무엇인가
   - Media Query를 통한 반응형 웹?
