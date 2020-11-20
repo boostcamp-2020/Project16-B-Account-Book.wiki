@@ -26,4 +26,4 @@
 - [Week 1](Peersession_W1)
 
 ## 🚀 산출물
-- [Week 1]()
+- [Week 1](week1_output)
