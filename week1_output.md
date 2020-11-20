@@ -1,5 +1,8 @@
 
+<img src="https://user-images.githubusercontent.com/38288479/99702565-493df880-2ad9-11eb-841d-6f9d56b40be4.png" width="300" height="200" />
+
 ## 🚀 Week 1 산출물 정리 
+
 <details>
   <summary>🔖 <b>MongoDB - ERD (설계 참고용)</b></summary>
 
