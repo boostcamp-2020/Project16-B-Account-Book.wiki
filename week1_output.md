@@ -34,7 +34,7 @@ const transactions = new Schema(
     accountBookId: Number,
     date: Date,
     category: String,
-    card: String,
+    paymentMethod: String,
     description: String,
     cost: Number,
     tag: [String],
@@ -44,7 +44,7 @@ const transactions = new Schema(
 );
 ```
 ```
-const account = new Schema(
+const paymentMethod = new Schema(
   {
     name: String
   },
