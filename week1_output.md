@@ -72,6 +72,7 @@ CREATE TABLE `transaction` ( -- 거래 내역
 
 <details>
   <summary>🔖 <b>Work Flow</b></summary>
+<br>
 
 ![image](https://user-images.githubusercontent.com/38288479/99493488-a25f3c80-29b2-11eb-88b0-e098e44bfdc1.png)
 
@@ -160,7 +161,7 @@ Write here
 <details>
   <summary>🔖 <b>화면 설계 (기획서)</b> </summary>
 
-- `moqups`를 활용한 기획서 작성
+- `moqups`를 활용해 기획서를 작성했습니다.
 
 ## 로그인 페이지
 ![image](https://user-images.githubusercontent.com/38288479/99702151-cddc4700-2ad8-11eb-9e15-ab9af6b46769.png)
@@ -168,43 +169,35 @@ Write here
 
 ## 가계부 선택 페이지
 ![image](https://user-images.githubusercontent.com/38288479/99745224-92636c00-2b1c-11eb-86a8-e02c086f6bfe.png)
+<br>
 
 ## 대시보드(메인 페이지)
 ![20201119_171157_36](https://user-images.githubusercontent.com/57941049/99639950-a57a2b80-2a8b-11eb-9622-366d5c3ceb36.jpg)
-
+<br>
 
 ## 수입/지출 페이지
 ![20201119_171157_37](https://user-images.githubusercontent.com/57941049/99639951-a612c200-2a8b-11eb-8702-6442a27f9e66.jpg)
-
-
 <br>
 
 ## 카드/계좌 페이지
 ![20201119_171157_38](https://user-images.githubusercontent.com/57941049/99639955-a6ab5880-2a8b-11eb-874b-2e3f7592d98b.jpg)
-
 <br>
 
 ## 카테고리/태그 페이지
 ![20201119_171157_39](https://user-images.githubusercontent.com/57941049/99639958-a743ef00-2a8b-11eb-8818-aa8429159866.jpg)
-
 <br>
 
 ## 달력 페이지
 ![20201119_171157_40](https://user-images.githubusercontent.com/57941049/99639960-a7dc8580-2a8b-11eb-8500-def586a36a42.jpg)
-
 <br>
 
 ## 보고서 페이지
 ![보고서](https://user-images.githubusercontent.com/57941049/99639761-5df39f80-2a8b-11eb-8114-86b60967265a.JPG)
-
 <br>
 
 ## 설정 페이지
 ![image](https://user-images.githubusercontent.com/38288479/99746217-4e249b80-2b1d-11eb-9a2e-a3178dd8dd1c.png)
-
-
 <br>
-
 
 </details>
 
