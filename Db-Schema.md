@@ -1,3 +1,5 @@
+## Collections
+
 ![erd](https://user-images.githubusercontent.com/57941049/99780119-5e5a6c00-2b59-11eb-9548-7632e56cefd2.jpeg)
 
 ## Mongoose schema
