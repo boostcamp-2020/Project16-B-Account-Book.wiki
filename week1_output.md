@@ -4,72 +4,141 @@
 ## 🚀 Week 1 산출물 정리 
 
 <details>
-  <summary>🔖 <b>MongoDB - ERD (설계 참고용)</b></summary>
+  <summary>🔖 <b>MongoDB Collections & Mongoose schema </b></summary>
 
-### MongoDB를 사용할 예정입니다.
-- 설계를 어떻게 진행할지에 대해서, 1주차에는 참고용으로 `ERD`로 설명드리겠습니다.
-- MongoDB로 설계한 내용은 다음 주에 추가하여 말씀드리겠습니다. 😄
+## Collections
 
-~~~mysql
-CREATE TABLE `user` ( -- 사용자
-  `id` int(45) auto_increment,
-  `name` varchar(45), -- 이름
-  `email` varchar(45) not null, -- 이메일
-  `password` varchar(100), -- 비밀번호
-  `imgUrl` varchar(100),  -- 유저 프로필 사진 (아직 필수 아님),
-  `startDay` varchar(40), -- 월요일 / 일요일 중 시작 일 선택
-  `isSunday` tinyint,
-  `createAt` timestamp not null default current_timestamp, -- 가입 일
-  PRIMARY KEY (`id`),
-  UNIQUE KEY `name` (`name`)
+![erd](https://user-images.githubusercontent.com/57941049/99780119-5e5a6c00-2b59-11eb-9548-7632e56cefd2.jpeg)
+
+## Mongoose schema
+```
+const user = new Schema(
+  {
+    authName: String,
+    authId: Number,
+  },
 );
-
--- 수입 카테고리 종류: 월급, 용돈, 기타수입
--- 지출 카테고리 종류: 식비, 생활, 쇼핑/뷰티, 교통, 의료/건강, 문화/여가, 미분류
-CREATE TABLE `category` ( -- 카테고리
-  `id` int(45) auto_increment,
-  `type` varchar(45) default 'expenditure', -- income (수입), expenditure (지출)
-  `title` varchar(45), -- 카테고리 명
-  PRIMARY KEY (`id`)
+```
+```
+const accountBook = new Schema(
+  {
+    accountBookId: Number,
+    accountBookName: String,
+    accountBookAuthorizedUsers: [String],
+  },
 );
-
--- 식사, 쇼핑, 의료, 통신, 미용
-CREATE TABLE `tag` ( -- 태그
-  `id` int(45) auto_increment,
-  `type` varchar(45) default 'expenditure', -- income (수입), expenditure (지출)
-  `title` varchar(45), -- 태그 명
-  PRIMARY KEY (`id`)
+```
+```
+const transactions = new Schema(
+  {
+    accountBookId: Number,
+    date: Date,
+    category: String,
+    card: String,
+    description: String,
+    cost: Number,
+    tag: [String],
+    imageUrl: String,
+    author: String,
+  },
 );
-
-CREATE TABLE `payment` ( -- 결제수단
-  `id` int(45) auto_increment,
-  `userId` int(45), -- 사용자 ID
-  `title` varchar(45), -- 결제수단 이름 (현대카드, 현금 등)
-  `state` varchar(45) default 'registered', -- 등록 상태인지, 삭제 상태인지
-  PRIMARY KEY (`id`),
-  FOREIGN KEY (`userId`) references user (`id`)
-  ON DELETE CASCADE
-  ON UPDATE CASCADE
+```
+```
+const account = new Schema(
+  {
+    name: String
+  },
 );
-
-CREATE TABLE `transaction` ( -- 거래 내역
-  `id` int(45) auto_increment,
-  `userId` int(45), -- 사용자 ID
-  `categoryId` int(45), -- 카테고리 ID
-  `paymentId` int(45), -- 결제수단 ID
-  `amount` int(45), -- 금액
-  `content` varchar(150), -- 거래 내용
-  `type` varchar(45) default 'expenditure', -- income (수입), expenditure (지출)
-  `updateAt` timestamp not null default current_timestamp on update current_timestamp, -- 시간은 GMT 기준
-  PRIMARY KEY (`id`),
-  FOREIGN KEY (`userId`) references `user` (`id`),
-  FOREIGN KEY (`categoryId`) references `category` (`id`),
-  FOREIGN KEY (`paymentId`) references `payment` (`id`)
+```
+```
+const category = new Schema(
+  {
+    name: String
+  },
 );
-~~~
+```
+```
+const tag = new Schema(
+  {
+    name: String
+  },
+);
+```
 
-### ERD
-![image](https://user-images.githubusercontent.com/13073517/99777087-26e9c080-2b55-11eb-82cc-88675629ca4a.png)
+
+
+## Db Collection sample
+
+### user
+```
+const user = [{
+  "_id": 1,
+  "authName": "name",
+  "authId": 1234,
+},]
+```
+### accountBook
+
+```
+const accountBook = [{
+  "_id": 1,
+  "accountBookId": 1,
+  "accountBookName": 'Name',
+  "accountBookAuthorizedUsers": ['Name'],
+},]
+```
+
+### transactions
+```
+const transactions = [{
+  "_id": 1,
+  "accountBookId": 1,
+  "date": "2020-01-15 14:20",
+  "category": "food",
+  "card": "naver card",
+  "description": "분식집에서 떡볶이 먹엇으~",
+  "cost": 20000,
+  "tag": ["분식집", "떡볶이"],
+  "imageUrl": "https://www.asiatime.co.kr/news/data/20191217/p1065600532377147_587_thum.jpg",
+  "author": "name",
+},]
+```
+### account
+```
+const account = [{
+  "_id": 1,
+  "name": "현대카드",
+},{
+  "_id": 2,
+  "name": "네이버페이"
+},]
+```
+
+
+### category
+```
+const category = [{
+  "_id": 1,
+  "name": "food"
+}, {
+  "_id": 2,
+  "name": "transportation"
+}, {
+  "_id": 3,
+  "name": "education"
+},]
+```
+
+### tag
+```
+const tag = [{
+  "_id": 1,
+  "name": "분식집"
+}, {
+  "_id": 1,
+  "name": "떡볶이"
+},]
+```
 
 </details>
 
