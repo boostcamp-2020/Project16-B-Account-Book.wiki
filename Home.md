@@ -1,8 +1,9 @@
-## 😃 팀원
+## 😃팀원 소개
 
-- [J018 권예지](https://github.com/Yejikwon)
-- [J169 임기봉](https://github.com/gyim1345)
-- [J188 정지찬](https://github.com/jch422)
+| J018 권예지 | J169 임기봉 | J188 정지찬  |
+| :--------: | :--------: | :---------: |
+|   <img src="https://ca.slack-edge.com/T019JFET9H7-U019PBWRG03-8b6c9029f984-512" alt="img" height="150px" width="150px" /> |   <img src="https://avatars2.githubusercontent.com/u/57941049?s=460&u=b20800e6bc681bf4c683143cbcf11b9aa7dcf50c&v=4 =150x150" alt="img" height="150px" width="150px" />     | <img src="https://user-images.githubusercontent.com/38288479/99750943-9e532c00-2b24-11eb-82de-933279ed77dc.png" alt="img" height="150px" width="150px" />
+| *Yejikwon*| *gyim1345* |*jch422* |
 
 ## 🌏 Global
 - [Home](Home)
