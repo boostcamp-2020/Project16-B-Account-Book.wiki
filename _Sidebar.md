@@ -18,6 +18,7 @@
 
 ## 📜 스크럼 기록
 - [Week 1](Scrum_W1)
+- [Week 2](Scrum_W2)
 
 ## 🎞 팀 회고록
 - [Week 1](Retrospection_W1)
