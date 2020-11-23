@@ -53,3 +53,5 @@ const store = createStore(reducer);
 ### 비동기 처리 방법
 - 리듀서 안에서 비동기를 하게 되면 3번 원칙인 '상탯값은 순수 함수에 의해서만 변경되어야 한다.' 위배된다. 그래서 middleware에서 처리 하는데 이때 패키지를 쓴다.
 - redux-thunk, redux-observable, redux-saga
+
+출처: 실전 리액트 프로그래밍, 이재승, 인사이트(2020), pg 249~308
