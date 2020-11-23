@@ -41,7 +41,6 @@ const middleware = store => next => action => next(action)
 - 리덕스의 상탯값을 가지는 객체다.
 - 액션의 발생은 스토어의 dispatch 메서드로 시작된다
 - 스토어는 액션이 발생하면 미들웨어 함수를 실행하고, 리듀서를 실행해서 상탯값을 새로운 값으로 변경한다.
-- 사전에 등록된 모든 이벤트 처리 함수에게 액션의 처리가 끝났음을 알린다.
 ```js
 const INITIAL_STATE = { value: 0};
 const reducer = createReducer(INITIAL_STATE, {
