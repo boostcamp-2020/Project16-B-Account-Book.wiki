@@ -1,0 +1,11 @@
+  - nosql(Not Only SQL)
+  - Document Database. Collections으로 구성 되어 있는데 collection은 table이라고 생각 하면 편하고 table안에 record는 document로 구성 되어 있다.
+  - document는 field/value 값을 가지는데 이것은 json이랑 거의 같은 구조라고 생각 하면된다.
+  - 다른 점은 document가 생성 되면 고유 field 인 _id와 임의 숫자가 value값에 들어간다.
+![mongodb](https://poiemaweb.com/img/mongodb-structure.png)
+- 장점
+  - document는 json 형태라고 볼수도 있으니 많은 언어에 호환이 된다.
+  - 동적 스키마/Schema-less
+    - collection내의 각 Document는 스키마가 없거나 다를 수 있다. (rdbms 는 schema 를 변경시 모든 데이터를 변경 해야 하지만 nosql은 그렇지 않다.)
+    - joinless 대신 고속 crud query
+    - Scalability(확장성)이 좋고 Sharding(db 분할 기술)클러스터 구축 이 가능하다
