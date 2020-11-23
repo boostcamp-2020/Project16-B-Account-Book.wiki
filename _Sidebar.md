@@ -10,7 +10,7 @@
 - [기타 논의](Discussion)
 
 ## 📝 Docs
-- [ERD](ERD)
+- [ERD](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/Db-Schema)
 - [API 명세서](API_Statement)
 - [FE 프로젝트 구조](FE_Architecture)
 - [BE 프로젝트 구조](BE_Architecture)
