@@ -3,7 +3,7 @@
 ![erd](https://user-images.githubusercontent.com/57941049/99783866-59e48200-2b5e-11eb-9931-96e94e61a03a.jpeg)
 
 ## Mongoose schema
-```
+```js
 const user = new Schema(
   {
     authName: String,
@@ -11,7 +11,7 @@ const user = new Schema(
   },
 );
 ```
-```
+```js
 const accountBook = new Schema(
   {
     accountBookId: Number,
@@ -20,7 +20,7 @@ const accountBook = new Schema(
   },
 );
 ```
-```
+```js
 const transactions = new Schema(
   {
     accountBookId: Number,
@@ -35,7 +35,7 @@ const transactions = new Schema(
   },
 );
 ```
-```
+```js
 const paymentMethod = new Schema(
   {
     name: String
@@ -49,7 +49,7 @@ const category = new Schema(
   },
 );
 ```
-```
+```js
 const tag = new Schema(
   {
     name: String
@@ -62,7 +62,7 @@ const tag = new Schema(
 ## Db Collection sample
 
 ### user
-```
+```js
 const user = [{
   "_id": 1,
   "authName": "name",
@@ -71,7 +71,7 @@ const user = [{
 ```
 ### accountBook
 
-```
+```js
 const accountBook = [{
   "_id": 1,
   "accountBookId": 1,
@@ -81,7 +81,7 @@ const accountBook = [{
 ```
 
 ### transactions
-```
+```js
 const transactions = [{
   "_id": 1,
   "accountBookId": 1,
@@ -96,7 +96,7 @@ const transactions = [{
 },]
 ```
 ### account
-```
+```js
 const account = [{
   "_id": 1,
   "name": "현대카드",
@@ -108,7 +108,7 @@ const account = [{
 
 
 ### category
-```
+```js
 const category = [{
   "_id": 1,
   "name": "food"
@@ -122,7 +122,7 @@ const category = [{
 ```
 
 ### tag
-```
+```js
 const tag = [{
   "_id": 1,
   "name": "분식집"
