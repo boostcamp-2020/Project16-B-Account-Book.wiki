@@ -22,6 +22,7 @@
 
 ## 🎞 팀 회고록
 - [Week 1](Retrospection_W1)
+- [Week 2](Retrospection_W2)
 
 ## 👫 피어세션
 - [Week 1](Peersession_W1)
