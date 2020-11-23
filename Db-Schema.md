@@ -42,7 +42,7 @@ const paymentMethod = new Schema(
   },
 );
 ```
-```
+```js
 const category = new Schema(
   {
     name: String
