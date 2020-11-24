@@ -1,4 +1,4 @@
-## PIGGY BOOK
+## ✨ PIGGY BOOK ✨
 
 ## 🌏 Global
 - [Home](Home)
