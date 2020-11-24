@@ -24,9 +24,7 @@
 - api 명세서 작성
 - back log 작성
 
-
-
-## 📄 2020.11.24 (화)
+<hr />
 
 ## 📄 2020.11.24 (화)
 
@@ -118,6 +116,7 @@
 - 서버 생성 완료되면 => github Action
     - **github action yml**
 
+<hr />
 
 ## 📄 2020.11.25 (수)
 ### What did we do?
