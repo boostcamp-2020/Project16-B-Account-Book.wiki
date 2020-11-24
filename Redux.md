@@ -32,7 +32,7 @@ store.dispatch({ type: 'ADD', title: '타이틀 추가할 내용', priority:'hig
 
 ### 미들웨어
 - 리듀서가 액션을 처리하기 전에 실행되는 함수다. 
-- 디버깅 목적으로 삭탯값 변경 시 로그를 출력하거나, 리듀서에서 발생한 예외를 서버로 전송하는 등의 목적으로 활용 한다.
+- 디버깅 목적으로 상탯값 변경 시 로그를 출력하거나, 리듀서에서 발생한 예외를 서버로 전송하는 등의 목적으로 활용 한다.
 ```js
 const middleware = store => next => action => next(action)
 ```
@@ -80,7 +80,7 @@ const store = createStore(reducer);
     ```
 
 - 액션 객체는 type 필드를 반드시 가진다
-    - type ⇒ 액션의 읾이라고 생각하면 된다
+    - type ⇒ 액션의 이름이라고 생각하면 된다
     - ex)
 
     ```jsx
