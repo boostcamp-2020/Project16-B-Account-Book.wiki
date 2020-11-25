@@ -42,7 +42,7 @@ const store = createStore(reducer);
 
 const store = configureStore({
   reducer: rootReducer,
-  middleware: [thunk, logger],
+  middleware: [ logger],
 })
  ```
 
