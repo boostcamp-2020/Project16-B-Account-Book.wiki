@@ -18,7 +18,7 @@
 - [BE 프로젝트 구조](BE_Architecture)
 - [기획서](기획서)
 - [백로그](https://docs.google.com/spreadsheets/d/1jDDLhGgcqhkpBpCpS5ui8E4Z4kdRiSQWJPjWyCyrodg/edit#gid=0)
-
+- [Github Action](Github_Action)
 ## 📜 스크럼 기록
 - [Week 1](Scrum_W1)
 - [Week 2](Scrum_W2)
