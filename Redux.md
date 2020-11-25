@@ -444,6 +444,23 @@ const store = createStore(
 
 <hr />
 
+
+### Redux 설치
+- react-redux는 redux와 react 컴포넌트를 연동하여 store에 저장된 상태를 props로 전달하도록 도와준다.
+- **어느 곳은 redux만 설치해도 된다고 하는데.. 확실히 잘 모르겠다..!**
+~~~js
+npm install --save redux
+npm install --save react-redux
+~~~
+
+<hr />
+
+- 폴더 구조
+  - components : 컴포넌트들, 화면에 보여지는 애들
+  - modules : 액션, 리듀서 저장
+  - ![image](https://user-images.githubusercontent.com/13073517/100168267-46da0500-2f04-11eb-98df-4f293fec9eb9.png)
+
+
 ### 참고
 - [6장.리덕스](https://react.vlpt.us/redux/)
 - [리덕스+리액트](https://velog.io/@hwang-eunji/%EB%A6%AC%EB%8D%95%EC%8A%A4-%EC%A0%95%EB%A6%AC-redux-1)
