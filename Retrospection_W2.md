@@ -119,17 +119,26 @@
 <hr />
 
 ## 📄 2020.11.25 (수)
-### What did we do?
-- 
-### 📚 회고
-- 
-<br>
 
-## 📄 2020.11.26 (목)
 ### What did we do?
+- 호눅스님의 transaction 수업 :+1: 
+- **ncloud 서버 생성** ☁ 
+    - 한글 및 ssh 인증서 설정 
+    - 가계부 프로젝트 clone
+- **Github Action 스크립트 적용**
+    - [빌드 테스트 및 자동 배포 적용](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/Github_Action)
+- **Front-end 구조 설정**
+    - presentational / container component로 분리
+    - slice.js -> ducks 패턴 적용 
 - 
+
 ### 📚 회고
-- 
+- 본격적으로 코드를 작성하기 시작해서 보람있었다
+- GitHub Action을 사용해서 배포 작업을 하던 중 ssh 접속 오류가 발생해서 굉장히 당황스러웠다.
+    - pem으로 생성된 default 비밀번호에는 특수문자가 포함되어 오류가 발생했던 것 같다..😥😥
+- Redux-toolkit 을 사용하면 Redux를 좀 더 효율적이고 간편하게 사용할 수 있다는 것을 알게되었지만, toolkit도 좀 더 확실히 공부하고 활용해야겠다고 느꼈습니다.
+- 얼른 구조 공부를 열심히해서 본격적인 개발에 들어가고 싶어요~!
+- 똑똑한 우리 팀원분들 덕분에 오늘도 알차게, 열심히 보냈습니다!
 
 <br>
 
