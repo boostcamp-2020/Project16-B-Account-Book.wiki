@@ -100,3 +100,7 @@ const selectVisibleTodos = createSelector(
 )
 
 ```
+
+참고 자료  
+- https://jbee.io/react/introduce-redux-starter-kit/
+- https://velog.io/@jhj46456/Redux-Toolkit
