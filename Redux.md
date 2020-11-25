@@ -448,6 +448,7 @@ const store = createStore(
 ### Redux 설치
 - react-redux는 redux와 react 컴포넌트를 연동하여 store에 저장된 상태를 props로 전달하도록 도와준다.
 - **어느 곳은 redux만 설치해도 된다고 하는데.. 확실히 잘 모르겠다..!**
+  - [찾아보니 2개 같이 쓰는 것을 권장함!](https://kamang-it.tistory.com/entry/React-12react-redux%EB%A1%9C-redux%EB%8D%94-%EC%A7%81%EA%B4%80%EC%A0%81%EC%9D%B4%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 ~~~js
 npm install --save redux
 npm install --save react-redux
