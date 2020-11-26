@@ -14,8 +14,15 @@ host@123.456.789's password: mypassword
 ```
 <br />
 
-### 📄 applyboy ssh 원격 접속 설정 githubAction.yml
-```shell=
+### 📄 workflows 파일 만들기 (github actions)
+- Actions 탭 -> New Workflow 클릭 
+![image](https://user-images.githubusercontent.com/13073517/100360554-6c6a2a00-303c-11eb-9ea7-af8c677055c7.png)
+
+<br />
+
+### 📄 githubAction.yml 작성
+- `master` 브랜치에 코드가 `push` 되면 workflow가 동작
+```bash
 name: Node.js CI
 ...
 jobs:
