@@ -58,7 +58,7 @@
 
 ### ✨ 오늘 할 일 
 **0. PR에 대한 review 남기기**
-    - [질문: {payload: test }의 의미는?](https://github.com/boostcamp-2020/Project16-B-Account-Book/pull/8/files/ce57908f979f9e1e857bee6857fc98f85532d88e#diff-477432419647e6fd6b141f92b56d21105d8d218de7338cf9139bffbe2ceb73e2)
+- [질문: {payload: test }의 의미는?](https://github.com/boostcamp-2020/Project16-B-Account-Book/pull/8/files/ce57908f979f9e1e857bee6857fc98f85532d88e#diff-477432419647e6fd6b141f92b56d21105d8d218de7338cf9139bffbe2ceb73e2)
     -  { 객체 프로퍼티: 목표 변수 }로 변경 가능함 확인
     ~~~js
     let options = {
@@ -79,17 +79,17 @@
     alert(h);      // 200
     ~~~
 
-**1. trouble-shooting**
-**2. issue / project / milestone**
+**1. trouble-shooting** <br/>
+**2. issue / project / milestone** <br/>
 **3. [FE] React - 협업 개발 방법**  
-- 1) 원자 단위 : 스토리북
-- 2) 컴포넌트 단위: 각 페이지에서 일부 일부를 각자 맡음
-- 3) 페이지 단위: 가장 빠르게 구현 가능 
+- 원자 단위 : 스토리북
+- 컴포넌트 단위: 각 페이지에서 일부 일부를 각자 맡음
+- 페이지 단위: 가장 빠르게 구현 가능 
     - but, 컴포넌트 재사용성을 위해서는 각자 하나를 개발하면 어떤 것을 개발했는지 바로바로 말해주고, 공유를 잘해야 함
     - 잘못하면 각 페이지 별로 각자 다른 느낌이 발생 할 수 있음
  
-=> ✔ 2번과 3번을 섞어서 진행하기로 결정!!
-=> 우선 header나 sidebar는 같이 만드는 것도 좋을 것 같네용 ㅎㅎ
+=> ✔ 2번과 3번을 섞어서 진행하기로 결정!! <br/>
+=> 우선 header나 sidebar는 같이 만드는 것도 좋을 것 같네용 ㅎㅎ <br/>
 
 <br/>
 
