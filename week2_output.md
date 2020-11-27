@@ -30,26 +30,28 @@
 
 <details>
 <summary>🔖 <b>FE 구조설정 </b> <b></b></summary>
-    📦src<br/>
-     ┣ 📂components<br/>
-     ┃ ┣ 📂containers<br/>
-     ┃ ┃ ┣ 📜DashboardContainer.jsx<br/>
-     ┃ ┃ ┗ 📜LoginFormContainer.jsx<br/>
-     ┃ ┗ 📂presentational<br/>
-     ┃ ┃ ┣ 📂common<br/>
-     ┃ ┃ ┃ ┣ 📜Header.jsx<br/>
-     ┃ ┃ ┃ ┣ 📜Layout.jsx<br/>
-     ┃ ┃ ┃ ┣ 📜Sidebar.jsx<br/>
-     ┃ ┃ ┣ 📜DashboardPieChart.jsx<br/>
-     ┃ ┃ ┣ 📜DashboardVisualExpense.jsx<br/>
-     ┃ ┃ ┗ 📜LoginForm.jsx<br/>
-     ┣ 📂pages<br/>
-     ┃ ┣ 📜AccountBookPage.jsx<br/>
-     ┃ ┣ 📜AnalysisPage.jsx<br/>
-     ┃ ┣ 📜CalendarPage.jsx<br/>
-     ┣ 📂services<br/>
-     ┃ ┗ 📜api.js<br/>
-     ┗ 📜App.jsx<br/>
+
+    📦src
+     ┣ 📂components
+     ┃ ┣ 📂containers
+     ┃ ┃ ┣ 📜DashboardContainer.jsx
+     ┃ ┃ ┗ 📜LoginFormContainer.jsx
+     ┃ ┗ 📂presentational
+     ┃ ┃ ┣ 📂common
+     ┃ ┃ ┃ ┣ 📜Header.jsx
+     ┃ ┃ ┃ ┣ 📜Layout.jsx
+     ┃ ┃ ┃ ┣ 📜Sidebar.jsx
+     ┃ ┃ ┣ 📜DashboardPieChart.jsx
+     ┃ ┃ ┣ 📜DashboardVisualExpense.jsx
+     ┃ ┃ ┗ 📜LoginForm.jsx
+     ┣ 📂pages
+     ┃ ┣ 📜AccountBookPage.jsx
+     ┃ ┣ 📜AnalysisPage.jsx
+     ┃ ┣ 📜CalendarPage.jsx
+     ┣ 📂services
+     ┃ ┗ 📜api.js
+     ┗ 📜App.jsx
+
 - presentational / container component 로 분리<br/>
 
 &nbsp; &nbsp; &nbsp; - presentational: 상태관리가 이루어지 않는 컴포넌트<br/>
