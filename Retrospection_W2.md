@@ -105,9 +105,7 @@
 - [벨로퍼트 리액트 리덕스](https://react.vlpt.us/basic/)
 - [jbbe react toolkit 설명](https://jbee.io/react/introduce-redux-starter-kit/)
 - [toolkit 공식문서](https://redux-toolkit.js.org/)
-- [react toolkit + redux + container/presentational + test 예제](https://github.com/ahastudio/CodingLife/tree/main/20200719/react)
-- [ReactMemo 들어가있는 컴포넌트 예제](https://github.com/ahastudio/CodingLife/blob/main/20200719/react/src/components/presentational/Categories.jsx)
-<br/>
+
 
 #### 내일 할 것
 - Redux 공부한 내용 공유 (함께 성장하기! 🙆‍♂️🙆‍♀️)
