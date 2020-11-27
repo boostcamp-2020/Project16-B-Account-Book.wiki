@@ -20,4 +20,6 @@ scale은 모든 시각적 인코딩을 나타낼 수 있다. 예를 들자면 �
 
 이 모듈은 작동하도록 설계된 순차적, 분산적, 범주적 색 구성표를 제공한다.
 
-예) ![색상](https://raw.githubusercontent.com/d3/d3-scale-chromatic/master/img/category10.png)
+예) 
+d3.schemeCategory10  
+![색상](https://raw.githubusercontent.com/d3/d3-scale-chromatic/master/img/category10.png)
