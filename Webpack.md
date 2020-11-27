@@ -8,12 +8,15 @@
         - (번들시) 불필요한 코드를 제거해 주는 기능
         - 기본적으로 제공 되어 있다
         ```js
+        //util.js
         export const func1 = () => {
           console.log('func1');
         }
         export const func2 = () => {
           console.log('func2')
         }
+        //use.js
+        import { func1 } from ./util.js
         func1();
          ```
         - 위 코드 번들시에 func2는 번들에 안들어가 있다.(treeshaking)
