@@ -2,3 +2,4 @@
 - [MongoDB](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/MongoDB)
 - [immer](immer)
 - [Redux-Toolkit](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/Redux-toolkit)
+- [Webpack](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/Webpack)
