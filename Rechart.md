@@ -8,7 +8,7 @@ Recharts는 React 및 D3으로 작성된 차트 라이브러리 입니다.
 2. Native SVG 지원, 일부 D3 submodules에 한해 경량화
 3. Declarative components이고, 차트의 component는 순수하게 presentational 하다.
 
-단, 이 라이브러리 사용시 외부 라이브러리 [d3-scale과 d3-scale-chromatic](https://github.com/d3/d3-scale-chromatic)에 의존적이다.
+단, 이 라이브러리 사용시 외부 라이브러리 [d3-scale과 d3-scale-chromatic](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/d3-scale,-d3-scale-chromatic)에 의존적이다.
 
 예)
 ```js
