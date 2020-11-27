@@ -51,8 +51,9 @@
      ┃ ┗ 📜api.js<br/>
      ┗ 📜App.jsx<br/>
 - presentational / container component 로 분리<br/>
-&nbsp&nbsp&nbsp - presentational: 상태관리가 이루어지 않는 컴포넌트<br/>
-&nbsp&nbsp&nbsp - container: 리덕스와 연동되어 있는 컴포넌트<br/>
+
+&nbsp; &nbsp; &nbsp; - presentational: 상태관리가 이루어지 않는 컴포넌트<br/>
+&nbsp; &nbsp; &nbsp; - container: 리덕스와 연동되어 있는 컴포넌트<br/>
 - slice.js -> ducks 패턴을 적용<br/>
 
 </details>
