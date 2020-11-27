@@ -138,7 +138,7 @@
 - 얼른 구조 공부를 열심히해서 본격적인 개발에 들어가고 싶어요~!
 - 똑똑한 우리 팀원분들 덕분에 오늘도 알차게, 열심히 보냈습니다!
 
-<br>
+<hr />
 
 ## 📄 2020.11.26 (목)
 ### What did we do?
@@ -154,13 +154,35 @@
 - 코드 리뷰 처음 해봤는데 재밌었다
 - 팀원 피드백으로 부터 배울 점이 많은 것 같다.
 
-<br />
+<hr />
 
 ## 📄 2020.11.27 (금)
 ## 🙋‍♂️ 이번주는 어땠나요?
+- 개발을 조금 맛봐서 좋았다
+- 공부해서 너무 좋았다.
+- 공부를 병행하면서 기획을 진행했다. 
+- 아직은 기획도 공부도 모두 많이 부족한 것 같다
+- 이번 주 개발된 게 생겨서 보람찼다.
+- 나도 간식 준비를 해야겠다.
+<br />
 
 ## :hammer_and_wrench: 개선할 사항이 있을까요?
-
+- 마일스톤, 각자 개발할 부분 백로그에 기록
+- 개발 순서
+    - frontend & backend 개발 필요할 때마다 병행하기!
+    - 테스트 코드 작성하기!(우선 백 부터)
+        - 백 테스트
+            - 통합 테스트
+                - 하게 되면 TEST DB 연동 해야함
+            - 단일 테스트
+                - 모킹으로 의존성 제거
+- env 분리
+    - 개발용, 프로덕션용으로 나누는 건 어떨까?
+- 공부 한거 정리 해서 올리기!!!
+    - 사소한 것도 올리자! :+1: 
 <br />
 
 ## 🤗 발표 후 받은 피드백
+- [CODE OWNERS](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/about-code-owners)
+- [CODE OWNERS DOCS](https://docs.gitlab.com/ee/user/project/code_owners.html
+)
