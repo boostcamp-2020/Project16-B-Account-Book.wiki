@@ -33,3 +33,4 @@
 
 ## 🚀 산출물
 - [Week 1](week1_output)
+- [Week 2](week2_output)
