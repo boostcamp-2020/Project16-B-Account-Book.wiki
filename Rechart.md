@@ -13,27 +13,27 @@ Recharts는 React 및 D3으로 작성된 차트 라이브러리 입니다.
 예)
 ```js
 <PieChart width={400} height={325}>
-            <Legend paylodUniqBy />
-            <Pie
-              data={data}
-              dataKey="value"
-              cx={200}
-              cy={125}
-              startAngle={180}
-              endAngle={-180}
-              innerRadius={60}
-              outerRadius={70}
-              label={renderLabelContent}
-              paddingAngle={5}
-              isAnimationActive={true}
-            >
-              {data.map((entry, index) => (
-                <Cell key={`slice-${index}`} fill={colors[index % 10]} />
-              ))}
-              <Label width={50} position="center">
-                지출
-              </Label>
-            </Pie>
-          </PieChart>
+  <Legend paylodUniqBy />
+  <Pie
+    data={data}
+    dataKey="value"
+    cx={200}
+    cy={125}
+    startAngle={180}
+    endAngle={-180}
+    innerRadius={60}
+    outerRadius={70}
+    label={renderLabelContent}
+    paddingAngle={5}
+    isAnimationActive={true}
+  >
+    {data.map((entry, index) => (
+      <Cell key={`slice-${index}`} fill={colors[index % 10]} />
+    ))}
+    <Label width={50} position="center">
+      지출
+    </Label>
+  </Pie>
+</PieChart>
 ```
 ![chart](https://user-images.githubusercontent.com/57941049/100324305-65c2bf00-300a-11eb-9202-3c527e53345d.png)
