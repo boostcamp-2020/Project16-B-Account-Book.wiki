@@ -29,6 +29,7 @@
 
 ## 👫 피어세션
 - [Week 1](Peersession_W1)
+- [Week 2](PeerSession_W2_GB_JC)
 
 ## 🚀 산출물
 - [Week 1](week1_output)
