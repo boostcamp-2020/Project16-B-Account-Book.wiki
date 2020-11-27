@@ -1,6 +1,6 @@
 # [Rechart](https://github.com/recharts/recharts)
 
-Recharts는 React 및 D3으로 작성된 차트 라이브러리 입니다.
+Recharts는 React 및 D3으로 작성된 차트 라이브러리다.
 
 이 라이브러리의 주요 목적은 고통 없이 리액션 애플리케이션에서 차트를 작성할 수 있도록 도와주는 것이다. 
 
