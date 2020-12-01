@@ -35,3 +35,37 @@
 - continue 모각코...
 
 <hr />
+
+## 📄 2020.12.01 (화)
+
+### What did we do?
+
+- 페이지 개발 (모각코)
+    - 대시보드
+        - 반응형으로 변경
+    - 카드/계좌
+        - 등록 / 삭제 이벤트 처리 & DB 연동
+        - 반응형으로 변경
+    - 카테고리/태그
+        - 반응형 수정
+    - 로그인
+        - Oauth api 신청(github/naver)
+- API 작성 
+    - PUT /payment/
+    - DELETE /payment/
+
+### 📚 회고
+- `청개구리🐸`님 덕에 코드를 이쁘게 수정했다.
+- 그치만.. 코딩할 때마다 난관이 생긴다..^^
+    - 성장하고 계시군요 추카드립니다.
+- 컴포넌트 재사용 해보니까 좋았다.
+-  :clock1: :runner:  :clock2: :runner:  :clock3: :runner:  :clock4: :clock5: :walking: :clock6:  :clock7: :walking: :clock8:  :clock9: :clock10: :sleeping_accommodation: :clock11: :clock12: :sob:    
+
+#### 보완할 부분
+- BE에서 error-handling
+
+#### 내일 할것
+- 작업한 부분 merge
+- continue 모각코...
+
+<hr />
