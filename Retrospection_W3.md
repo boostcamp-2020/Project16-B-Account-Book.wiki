@@ -69,3 +69,14 @@
 - continue 모각코...
 
 <hr />
+
+📄 2020.12.02 (수)
+What did we do?
+- [호눅스]님 수업 - mongoDB
+- 로그인 Oauth(github, naver)
+- 모각코
+- sweetalert2 적용
+- accountBookId를 api call 시에 넘기는 방법에 대한 논의
+
+📚 회고
+보완할 부분
