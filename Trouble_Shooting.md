@@ -13,3 +13,22 @@
         - path: 모든 출력 파일을 저장할 로컬 디스크 디렉터리
         - publicPath: 번들 파일을 업로드한 위치
         - https://stackoverflow.com/questions/28846814/what-does-publicpath-in-webpack-do
+
+## #2 accountbookId를 어떻게 저장하고 보낼지
+
+- accountbookId 를 어떻게 넘겨야 할지 고민 중
+    1. params에 주입(get/post 등 모든 http 메서드)
+        - url창이 더러워진다.
+    2. session에 저장 
+        - JWT 와 session을 같이 사용하는 것은 바람직 하지 않다 
+        - 너무 복잡해진다.
+        - session은 (서버에서) 보통 인증을 유지하기 위해 사용하는데 
+    3. token에 저장
+        - 로그인 -> 토큰 발행 -> 가계부 선택 -> 토큰 재발행
+        - 로그인 할때 토큰 발행하므로 accountbook 선택 할거면 다시 발행하던가 아니면 로그인 하고 accountbook 선택 후 토큰을 발행해야 한다.
+            - 토큰은 인증 관련 된거라서 이건 좀 이상하다.
+    4. cookie에 저장
+        - [cookie 설명](https://lovefor-you.tistory.com/247
+)
+        - 쇼핑몰 장바구니 저장 기능처럼, 개인별 선택한 가계부 번호를 쿠키에 저장
+    => 개인화 용도
