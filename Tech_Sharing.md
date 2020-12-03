@@ -1,1 +1,7 @@
-- TO DO
+- [Redux](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/Redux)
+- [MongoDB](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/MongoDB)
+- [immer](immer)
+- [Redux-Toolkit](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/Redux-toolkit)
+- [Webpack](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/Webpack)
+- [Rechart](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/Rechart)
+- [d3-scale, d3-scale-chromatic](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/d3-scale,-d3-scale-chromatic)
