@@ -115,6 +115,11 @@
     4. useRef 쓰기 
         - 깔끔하게 되지만 useRef는 DOM 조작 하는거라서... react 쓰는 이유중 하나가 DOM 조작을 안하기 위해서인데...
         - https://ko.reactjs.org/docs/refs-and-the-dom.html
+- Mongoose 배열에 중복없이 데이터 추가하기
+    - https://stackoverflow.com/questions/35399163/mongoose-array-push-without-duplicate
+        - $addToSet
+        - $ne
+
 
 - 보고서 분석 제외하기 기능
     - 카테고리/태그 제외하기 등 보고서 분석에 사용되는 기준들을 어디에 저장해서 관리하면 좋은가?
