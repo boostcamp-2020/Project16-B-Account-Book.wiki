@@ -80,3 +80,44 @@
 
 ### 📚 회고
 보완할 부분
+
+## 📄 2020.12.03 (수)
+### What did we do?
+
+- transaction crud
+    - 백 crud 완성
+    - 프론트 read 만 완성
+
+- payment 
+    - userId, accountBookId 정보를 body가 아닌, header에서 가져오도록 수정
+    - 카드 누르면 요청한 카드에 맞는 거래 내역 보여주는 페이지 개발 중
+
+- category/tag
+    - tag 추가/수정/삭제 진행중
+
+### 📚 회고
+보완할 부분
+
+### troubleshooting
+
+- cors
+  - **credentials**: Configures the Access-Control-Allow-Credentials CORS header. Set to true to pass the header, otherwise it is omitted.
+
+- handleSubmit props로 내려 받아서 쓰기.
+    - e.preventDefault 가 안되는듯?
+    - 해결 완료. 안보내줬었다ㅋㅋ
+
+- form input 값들 가져오기
+    1. e.target.....으로 가져오기
+        - 너무 길어진다.... e.target.firstchild.firstElementchild.value
+    3. state로 관리 하기
+        - input이 8개인데 state가 8개 생성이 된다... 너무 많다.
+    4. useRef 쓰기 
+        - 깔끔하게 되지만 useRef는 DOM 조작 하는거라서... react 쓰는 이유중 하나가 DOM 조작을 안하기 위해서인데...
+        - https://ko.reactjs.org/docs/refs-and-the-dom.html
+
+- 보고서 분석 제외하기 기능
+    - 카테고리/태그 제외하기 등 보고서 분석에 사용되는 기준들을 어디에 저장해서 관리하면 좋은가?
+    1. local-storage/cookie -> 제일 간편할 듯?
+    2. DB ->  복잡해진다
+    3. store -> 껐다켜면 사라진다
