@@ -122,3 +122,36 @@ user - paymentMethod
     - 로그인 후 토큰 발행할때 유저 정보도 같이 줘야 할지 고민중
     - 아니면 따로 요청을 한번 더 보내는게 맞는지 고민중
 
+<hr />
+
+## 20-12-04 스크럼
+### J018 권예지
+- 특정 결제수단을 선택하면 보여지는 payment 상세 페이지 구현
+- 리팩토링
+
+### J169 임기봉
+- 수입 지출 페이지 CRUD
+    - useRef를 쓰기 위해서 props 전달을 많이 해서 코드가 너무 더러워졌다. 리펙토링이 시급하다.
+
+### J188 정지찬
+- tag 페이지 드랍다운 CRUD 기능 완성
+- userId 받아오는 부분은 수정해야함(아직 하드코딩)
+    
+
+### 고민점
+- transaction에 수입인지 지출인지 확인할 수 있는 컬럼 필요
+    - 추가 외의 방법이 있을까?
+    1) 양수 음수로 구분
+    2) isExpenditure 같은 boolean을 추가적인 field로 준다
+- aggregate 에서 match and 연산... 어떻게 해야할까
+
+### 우리팀 정한 것
+- **userId: token**
+- **accoutBookId: cookie**
+
+### 알게된 점
+- JSON format의 default encoding은 UTF-8이다!
+
+~~~
+Content-type: application/json; charset=utf-8 designates the content to be in JSON format, encoded in the UTF-8 character encoding. Designating the encoding is somewhat redundant for JSON, since the default (only?) encoding for JSON is UTF-8. So in this case the receiving server apparently is happy knowing that it's dealing with JSON and assumes that the encoding is UTF-8 by default, that's why it works with or without the header.
+~~~
