@@ -41,3 +41,42 @@
 get, delete 요청 -> params
 post, patch 요청 -> body
 ~~~
+
+<hr />
+
+## 20-12-08 스크럼
+### J018 권예지
+- 카드/계좌 거래 내역 조회 시, 년도와 월 검토하는 query 구현
+- 최근 6개월 년도와 월을 구해 date list 리턴해주는 함수 구현
+    - month, year는 UTC로 변경 필요
+-  6개월 년도, 월을 선택할 수 있는 dropdown 구현
+-  calendar 디자인 진행
+
+
+### J169 임기봉
+- 수입 지출
+    - 추가 수정 모달 변경
+        - select로 고정 payment, tag 줌
+        - tag를 tag페이지에서 생성 한다는게 조금 ux면에서 안좋은 것 같아서 고민중
+    - 다수 삭제 기능 추가
+        - 체크박스
+        - 삭제 상태 추가
+
+
+### J188 정지찬
+- 가계부 선택 페이지
+    - 현재 선택된 가계부 glowing 효광
+    - 가계부 선택시 cookie에 accountBookId 추가
+    - dashboard 페이지로 이동
+    - 추가/삭제 구현 중
+- 피드백
+    - 색상 random 주면 혼란스러울 수 있다
+    - ${} 대신 params: { } 에 넣으면 더 좋을듯
+    
+
+### 고민점
+- **MMS parsing format**
+    - 있는 거 같은데 못찾겠다..
+    - 직접 만들어야할지..?
+    - format을 찾거나 만드신 팀이 있는지..?
+
