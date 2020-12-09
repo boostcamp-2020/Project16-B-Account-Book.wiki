@@ -21,7 +21,7 @@
 
 continue 모각코...
 <br />
-## 📄 2020.12.07 (월)
+## 📄 2020.12.08 (화)
 What did we do?
 - 모각코
 - 가계부 선택페이지 기능 구현
@@ -102,5 +102,43 @@ function smsParser(input) {
     - 원하는 페이지에 메모를 붙인다. (페이지 별)
     - 혹은 방명록 페이지를 만들어서 -> 하나의 페이지로 관리
 
+<br />
+
+## 📄 2020.12.09 (수)
+### What did we do?
+
+- [호눅스]님 마스터 세션
+    - elastic search
+- [타운홀 미팅]
 
 
+- 로그인/로그아웃
+  - 로그인 시 유저 정보 주입
+    - Header component에도 적용
+    - local storage에도 저장(새로고침 시 여기서 정보 가져옴)
+  - 로그인 시 적절한 페이지로 redirect
+  - 로그아웃 시 state/cookie/localstorage 삭제 및 redirect
+  - app router 재설정
+  - 404 페이지 디자인
+
+- Calendar 페이지
+    - Calendar 컨테이너 & Form 리팩토링
+    - 수입/지출 체크박스 상태관리 추가 및 디자인
+    - 수입/지출 체크박스 선택에 따른 거래내역 필터링
+    - 추가) 눌렀을 때 그 날의 내역 보여주기
+
+- Setting 페이지
+    - 로그인한 user Img, name 출력
+    - user 정보 가져오는 API 구현
+    - 
+    - Sun, Mon 설정 <-- 아직은 잘 모르지만 ㅎㅎ
+        - startDayOfWeek: { type: String, default: 'Sun' }, 
+    - 분석 시작 일 설정
+        
+        - startDateOfMonth: { type: Number, default: 1 },
+
+- 가계부 선택 페이지 피드백 바탕으로 수정
+- 보고서(analysis) 페이지 진행중
+    - rechart 로 간단한 화면 구현
+        - responsive container 적용해야 함
+        - data parsing 해야 함
