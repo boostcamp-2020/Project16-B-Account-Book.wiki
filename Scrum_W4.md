@@ -82,7 +82,7 @@ post, patch 요청 -> body
 
 <hr />
 
-## 20-12-08 스크럼
+## 20-12-09 스크럼
 ### J018 권예지
 -  Calendar Util 함수 구현
 -  Calendar 페이지 구현
