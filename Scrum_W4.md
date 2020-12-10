@@ -106,3 +106,32 @@ post, patch 요청 -> body
 - 통장 형식으로 디자인
     - 지금 디자인도 이쁩니다!
 - accessToken 유무에 따라 routing 및 layout 적용  
+
+<hr />
+
+## 20-12-10 스크럼
+### J018 권예지
+- Calendar 페이지 
+    - 리팩토링 (진행했지만 아직 더 필요..ㅎㅎㅎㅎ)
+    - 수입/지출 체크박스 컴포넌트 구현
+    - 체크 박스 선택에 따라 수입/지출 트랜잭션을 필터링해서 보여줄 수 있도록 TypeTemplate 구현
+
+- Settings 페이지
+    -  Settings에 필요한 userInfo 상태관리 진행
+    - 설정(셋팅) 페이지 기본 틀 구현 & 로그인한 user 정보 출력
+    - media query 적용
+    
+### J169 임기봉
+
+
+### J188 정지찬
+- 보고서 페이지 작성중
+    - 일별 누적 지출 / 건별 평균 지출액 
+    - 분석 항목 추가해야 함!
+    - UTCMonth 수정해야한다
+- cookie에서 accountBookId 추출하는 middleware도 만들어보자!!
+
+
+### 고민점(optional)
+- Cookie는 Header
+
