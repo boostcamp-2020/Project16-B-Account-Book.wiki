@@ -142,3 +142,45 @@ function smsParser(input) {
     - rechart 로 간단한 화면 구현
         - responsive container 적용해야 함
         - data parsing 해야 함
+
+<br/>
+
+## 📄 2020.12.10 (목)
+### What did we do?
+
+- 수입 지출 페이지
+    - ux향상을 위한 작업
+        - 단일 삭제 추가
+        - 결제 수단 및 태그를 만들어서 넣어야 했던거 이제 입력만 하면 추가가 되게끔 변경
+    - sms/mms 파서 적용
+        - 형식에 맞는 sms/mms 넣으면 거래내역 입력창에 해당 정보에 맞게 거래내역 입력폼 생성
+    - TODO
+        - csv로 거래내역 bulk insert
+- 보고서(analysis) 페이지
+    - UI 수정
+    - Top3 지출 추가
+    - 누적 지출 수정
+    - TODO
+        - cookie extract 미들웨어
+        - y-axis 오류 수정
+        - 분석 항목 추가 및 responsiveContainer 적용
+        - category 추가 해주세요
+- 달력 페이지
+    - 달력 계산 로직 수정
+    - UTC 시간 -> local time으로 변경
+    
+- Settings 페이지
+    - 가계부에 등록된 모든 사용자 정보 가져오는 API 개발
+    - 사용자 정보를 Card 형식으로 보여지도록 디자인
+    - 로그아웃 연동
+    - TODO
+        - 유저 가계부에서 삭제 (0번째 사람만 삭제 가능)
+        - 유저 가계부에 등록 (전체 user 검색 가능하게 하기)
+        - 로그인한 사용자 정보 표시 & 수정 기능
+        - Master는 조금 더 다르게 표시해주기
+        - axiosAPI로 변경하기!
+        
+- 배포
+    - 우리 팀 배포를 위한 GitHub OAuth App 생성
+    - 백엔드 배포 스크립트 작성
+    - 
