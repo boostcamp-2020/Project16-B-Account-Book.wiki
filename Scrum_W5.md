@@ -28,6 +28,7 @@
 ### 고민점(optional)
 - 고정 수입 & 고정 지출
     - 하게되면 User DB 안에 Field로!
-- 고민점: cost변환 없이 currency type을 db에 저장해도 될지?
+- currency
+    - cost변환 없이 입력한 currency type으로 db에 저장해도 될지?
     - db에 그대로 저장하게 되면 수정 사항이 어마어마하게 많아진다
 - 배포
