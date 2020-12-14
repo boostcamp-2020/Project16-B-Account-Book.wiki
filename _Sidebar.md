@@ -31,14 +31,14 @@
 - [Week 2](Retrospection_W2)
 - [Week 3](Retrospection_W3)
 - [Week 4](Retrospection_W4)
-- [Week 5](Retrospection_W4)
+- [Week 5](Retrospection_W5)
 
 ## 👫 피어세션
 - [Week 1](Peersession_W1)
 - [Week 2](PeerSession_W2)
 - [Week 3](PeerSession_W3)
 - [Week 4](PeerSession_W4)
-- [Week 5](PeerSession_W4)
+- [Week 5](PeerSession_W5)
 
 
 ## 🚀 산출물
