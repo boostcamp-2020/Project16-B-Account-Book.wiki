@@ -52,7 +52,7 @@
     - 하게되면 User DB 안에 Field로!
 - 배포
     - FE/BE: Nginx 사용해서 배포하는 걸로 바꿔보기
-    - BE: nCloud -> PM2 배포
+    - BE: Ncloud -> PM2 배포
     - GitHub Action
 
 
