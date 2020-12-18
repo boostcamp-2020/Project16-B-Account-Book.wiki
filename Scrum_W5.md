@@ -132,6 +132,8 @@
 - bundleAnalyzer 플러그인을 사용해 bundle 문제점 확인
 - react-icons 사이즈 줄이는 법 찾고있음..
 
+<hr />
+
 ## 20-12-18 스크럼
 ### J018 권예지
 - Setting 페이지 Modal scroll 적용 & Header 추가
