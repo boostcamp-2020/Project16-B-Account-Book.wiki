@@ -131,3 +131,21 @@
 - 배포 관련 webpack 설정 검색
 - bundleAnalyzer 플러그인을 사용해 bundle 문제점 확인
 - react-icons 사이즈 줄이는 법 찾고있음..
+
+## 20-12-18 스크럼
+### J018 권예지
+- Setting 페이지 Modal scroll 적용 & Header 추가
+- slice 페이지 별 파일 분리
+  (payment, calendar, setting)
+- 발표 스크립트 작성
+
+### J169 임기봉
+- 월 지출/수입 내역 필터 변경(gmt로 필터)
+- transaction slice 생성 및 refactoring
+- transaction input form css 변경
+
+### J188 정지찬
+- 보고서 페이지 filter가 category 나 tag 중 하나만 적용되도록 수정
+- 약간의 code refactoring
+- todo: slice.js 수정
+- todo: 태그 삭제 -> store에 저장된 transaction 과 일치시켜야 함
