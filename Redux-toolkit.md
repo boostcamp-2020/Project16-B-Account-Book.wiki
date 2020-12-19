@@ -1,8 +1,14 @@
-### Redux toolkit 이란?
+### 📌 Redux toolkit 이란?
 - Redux Toolkit은 Redux의 공식 개발 도구이다
-- 표준은 아니지만 효율적인 개발 방법이라고 제시되어 있다
-- 기존의 Redux를 사용하면서 액션 및 리듀서를 관리하기 위한 코드의 양이 늘어나는 문제도 어느정도 해결가능하다
+- Redux 로직 작성을 위해 Redux 제작자들이 공식적으로 추천하는 방법
+- 기존의 Redux를 사용하면서 액션 및 리듀서를 관리하기 위한 코드의 양이 늘어나는 문제를 해결가능!!
 
+### 📌 Redux toolkit 장점요약
+- 기존에는 리덕스 모듈하나를 만들려면 action type을 정의하고, action creator를 만들고 reducer까지 만들어야 했다
+- 이 모든 작업이 createSlice 를 사용하면 한 번에 가능하다
+    - slice를 활용할 때 각각의 액션 타입은 자동으로 (name)/(reducers의 method명)으로 선언된다
+
+### 📌 Redux toolkit 특징
 - Redux Devtools 기본 지원  
 - immer 기본 지원  - immutable 하게 상태를 다뤄야 하는데 createReducer 안에서 push 하게 되면 자동적으로 immer 씀. immer 쓰게 되면 자동으로 immutable하게 상태 업뎃하게 됨.
 
@@ -106,6 +112,6 @@ const selectVisibleTodos = createSelector(
 
 ```
 
-참고 자료  
+📌 참고 자료  
 - https://jbee.io/react/introduce-redux-starter-kit/
 - https://velog.io/@jhj46456/Redux-Toolkit
