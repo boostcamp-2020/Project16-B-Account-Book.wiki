@@ -91,10 +91,10 @@
 - ```
     module.exports = {
       devtool: 'cheap-eval-source-map'
-    }
+    }```
 - [소스 맵 설정 옵션 비교표](https://webpack.js.org/configuration/devtool/#devtool)
 
-
+- **Advanced**
     - [file loader](https://webpack.js.org/loaders/file-loader/) vs [url loader](https://webpack.js.org/loaders/url-loader/)
         - url-loader은 이미지 파일을 base-64로 변환하여 이미지 파일을 번들 파일에 포함 시키는 기능을 가지고 있다.
         - 이미지 파일을 번들 파일에 포함 시킴으로써 파일 요청 횟수를 줄일 수 있다. 그러나 파일이 너무 크면 안하는게 좋다.
