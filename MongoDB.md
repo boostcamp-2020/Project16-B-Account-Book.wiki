@@ -5,13 +5,13 @@
 ![mongodb](https://poiemaweb.com/img/mongodb-structure.png)
 
 - 특징
-  - 분산 컴퓨팅 시스템.
-  - 확장성이 뛰어납니다.
-  - 비용 절감.
+  - 분산 컴퓨팅 시스템.(sharding, replica)
+  - 확장성이 뛰어남.(수평확장 가능)
+  - 비용 절감 가능 (저렴한 범용 하드웨어 클러스터에 쉽게 설치할 수 있음)
   - 유연한 스키마 설계.
-  - 비정형 및 반정형 데이터를 처리합니다.
-  - 복잡한 관계는 없습니다.
-  - 오픈 소스입니다.
+  - 비정형 및 반정형 데이터를 처리함.(json, word, pdf...)
+  - 복잡한 관계는 없다.
+  - 오픈 소스다.
 
 
 - 장점
@@ -119,5 +119,6 @@
 reference:  
 - https://dev.to/lmolivera/everything-you-need-to-know-about-nosql-databases-3o3h#adv
 
-## 그외 개인적인 소감
-- 프로젝트를 
+## 그외 프로젝트 하면서 느꼈던 점
+- 프로젝트를 하면서 schema를 자주 바꾸게 되었는데 이때 mongodb의 schema 유연함을 몸소 느끼게 되었다.
+- embedded + subset 방식으로 사용 할려다 보니깐 중복 데이터를 만들어야 하거나 수정 해야 할때 sql보다 쿼리문을 더 짜야 되서 불편했던 점이 있었다.
