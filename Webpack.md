@@ -91,7 +91,7 @@
 - ```
     module.exports = {
       devtool: 'cheap-eval-source-map'
-    }```
+    }
 - [소스 맵 설정 옵션 비교표](https://webpack.js.org/configuration/devtool/#devtool)
 
 - **Advanced**
