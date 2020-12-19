@@ -1,5 +1,6 @@
 - [Redux](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/Redux)
 - [MongoDB](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/MongoDB)
+- [mongoose](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/Mongoose)
 - [immer](immer)
 - [Redux-Toolkit](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/Redux-toolkit)
 - [Webpack](https://github.com/boostcamp-2020/Project16-B-Account-Book/wiki/Webpack)
