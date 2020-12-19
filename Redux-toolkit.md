@@ -1,3 +1,8 @@
+### Redux toolkit 이란?
+- Redux Toolkit은 Redux의 공식 개발 도구이다
+- 표준은 아니지만 효율적인 개발 방법이라고 제시되어 있다
+- 기존의 Redux를 사용하면서 액션 및 리듀서를 관리하기 위한 코드의 양이 늘어나는 문제도 어느정도 해결가능하다
+
 - Redux Devtools 기본 지원  
 - immer 기본 지원  - immutable 하게 상태를 다뤄야 하는데 createReducer 안에서 push 하게 되면 자동적으로 immer 씀. immer 쓰게 되면 자동으로 immutable하게 상태 업뎃하게 됨.
 
