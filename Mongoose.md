@@ -1,7 +1,7 @@
-# Mongoose
+### 📌 Mongoose 소개
 Mongoose는 데이터를 위한 모델링 환경을 제공하는 ODM(object data modeling) 라이브러리다.
 
-## Object modeling
+### 📌 Object modeling
 ```
     // user schema 정의
     const userSchema = new mongoose.Schema({
@@ -26,6 +26,6 @@ Mongoose는 데이터를 위한 모델링 환경을 제공하는 ODM(object data
 
 ```
 
-## 프로젝트에서 느낀점
+### 📌 프로젝트에서 느낀점
 
 데이터의 type validation과 그외 자잘한것을 쉽게 도와줘서 너무 좋았다. 설정도 너무 쉽게 되서 좋았다. 가령 default값을 추가 혹은 수정 할때.
